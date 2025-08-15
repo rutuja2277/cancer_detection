@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lung Cancer Detection</title>
+    <link rel="stylesheet" href="./lungg.css" />
+    <link rel="icon" href="data:,">
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-firestore-compat.js"></script>
+  </head>
+  <body>
+    <header>
+      <h1>Lung Cancer Detection System</h1>
+      <p>Your health is our priority.</p>
+    </header>
+    <div class="container">
+        <form id="detection-form" enctype="multipart/form-data">
+        Enter Your Name<br />
+        <input type="text" id="name" name="name" required />
+        <input type="file" id="imageUpload" name="lung_image" />
+        <input type="checkbox" id="smoking" name="smoking" /> Smoking<br />
+        <input type="checkbox" id="yellowFingers" name="yellowFingers" /> Yellow Fingers<br />
+        <input type="checkbox" id="allergy" name="allergy" /> Allergy<br />
+        <input type="checkbox" id="alcoholConsuming" name="alcoholConsuming" /> Alcohol Consuming<br />
+        <input type="checkbox" id="coughing" name="coughing" /> Coughing<br />
+        <input type="checkbox" id="chestPain" name="chestPain" /> Chest Pain<br />
+        Enter Your Age<br /><input type="number" id="Age" name="age" required />
+        <button type="submit">Submit</button>
+      </form>
+      <div id="result"></div>
+    </div>
+    <footer>
+      <p>&copy; 2024 Lung Cancer Detection. All rights reserved.</p>
+    </footer>
+    <script src="./lungg.js"></script>
+    <script>
+      // Your web app's Firebase configuration
+      const firebaseConfig = {
+  apiKey: "AIzaSyCxHi5FBcYOvKtySREleoAr7zXAlEMiBRI",
+  authDomain: "lungscancerdetection.firebaseapp.com",
+  projectId: "lungscancerdetection",
+  messagingSenderId: "373195845856",
+  appId: "1:373195845856:web:a13b35cbe3ad4679142085",
+  measurementId: "G-S4NRV4NLFP"
+};
+
+      // Initialize Firebase
+      firebase.initializeApp(firebaseConfig);
+      const db = firebase.firestore();
+    </script>
+  </body>
+</html>

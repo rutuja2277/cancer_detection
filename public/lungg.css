@@ -1,0 +1,154 @@
+body {
+  font-family: "Arial", sans-serif;
+  background: url("https://img.freepik.com/premium-photo/male-doctor-holding-digital-tablet-medical-healthcare-tech-website-ads-concept-generative-ai_401949-1030.jpg") no-repeat center center fixed;
+  background-size: cover;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  animation: fadeInBackground 3s ease-in-out;
+}
+
+@keyframes fadeInBackground {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+header {
+  text-align: center;
+  padding: 20px;
+  background: rgba(58, 188, 239, 0.9);
+  color: white;
+  animation: slideInDown 1.6s ease-out;
+}
+
+@keyframes slideInDown {
+  0% { transform: translateY(-50px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+h1 {
+  margin: 0;
+}
+
+.container {
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 20px;
+  background: rgba(247, 247, 240, 0.95);
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+  animation: slideInLeft 1.5s ease-out;
+}
+
+@keyframes slideInLeft {
+  0% { transform: translateX(-50px); opacity: 0; }
+  100% { transform: translateX(0); opacity: 1; }
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="file"],
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 2px solid #0c0114;
+  border-radius: 5px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.checkbox-group {
+  margin-top: 10px;
+}
+
+.checkbox-group label {
+  display: inline;
+  font-weight: normal;
+  margin-left: 5px;
+}
+
+button {
+  padding: 12px 20px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s, transform 0.3s;
+  width: 100%;
+}
+
+button:hover {
+  background-color: #218838;
+  transform: scale(1.02);
+}
+
+#result {
+  margin-top: 20px;
+  font-weight: bold;
+  text-align: center;
+  animation: fadeInResult 2s ease-out;
+  padding: 15px;
+  border-radius: 5px;
+}
+
+@keyframes fadeInResult {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background: rgba(58, 188, 239, 0.9);
+  color: whitesmoke;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  animation: fadeInFooter 2s ease-out;
+}
+
+@keyframes fadeInFooter {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+#loading {
+  text-align: center;
+  margin: 10px 0;
+  color: #007bff;
+  font-weight: bold;
+}
+
+.loading {
+  color: #0066cc;
+  font-weight: bold;
+}
+.result {
+  padding: 15px;
+  border-radius: 5px;
+  margin-top: 15px;
+}
+.result.detected {
+  background-color: #ffebee;
+  border-left: 4px solid #f44336;
+}
+.result.not-detected {
+  background-color: #e8f5e9;
+  border-left: 4px solid #4caf50;
+}
+.error {
+  color: #d32f2f;
+  font-weight: bold;
+}
